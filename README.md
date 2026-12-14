@@ -42,7 +42,7 @@ Encontrou um erro ou quer sugerir melhorias? Abra uma **issue** ou envie um **pu
 
 ## 📄 Licença
 
-Conteúdo livre para estudo e compartilhamento. Ao reutilizar, cite a fonte e o autor.
+Este material está sob a licença [Creative Commons Atribuição 4.0 Internacional (CC BY 4.0)](LICENSE). Você pode compartilhar e adaptar, desde que cite a fonte e o autor.
 
 ---
 
